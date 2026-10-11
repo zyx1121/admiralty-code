@@ -1,0 +1,7 @@
+interface:
+  display_name: "Admiralty Code"
+  short_description: "Grade every claim by source and confirmation"
+  default_prompt: "Use $admiralty-code to grade each claim in this report: source A to F, confirmation 1 to 6."
+
+policy:
+  allow_implicit_invocation: true

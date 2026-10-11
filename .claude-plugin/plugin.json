@@ -1,0 +1,12 @@
+{
+  "name": "admiralty-code",
+  "version": "0.1.0",
+  "description": "Grade each claim an agent reports with the Admiralty Code: source reliability A to F, information credibility 1 to 6, so the reader sees what was observed, what was inferred and what nobody checked.",
+  "author": {
+    "name": "Yongxiang Zhan",
+    "url": "https://github.com/zyx1121"
+  },
+  "homepage": "https://github.com/zyx1121/admiralty-code",
+  "repository": "https://github.com/zyx1121/admiralty-code",
+  "license": "MIT"
+}

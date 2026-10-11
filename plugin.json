@@ -1,0 +1,5 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "admiralty-code",
+  "description": "Grade each claim an agent reports with the Admiralty Code: source reliability A to F, information credibility 1 to 6, so the reader sees what was observed, what was inferred and what nobody checked."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "admiralty-code",
+  "version": "0.1.0",
+  "description": "Admiralty Code grades for Codex reports: source reliability A to F, information credibility 1 to 6.",
+  "author": {
+    "name": "Yongxiang Zhan",
+    "url": "https://github.com/zyx1121"
+  },
+  "homepage": "https://github.com/zyx1121/admiralty-code",
+  "repository": "https://github.com/zyx1121/admiralty-code",
+  "license": "MIT",
+  "keywords": [
+    "admiralty-code",
+    "source-reliability",
+    "verification",
+    "skills",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Admiralty Code",
+    "shortDescription": "Grade every claim by source and confirmation",
+    "longDescription": "Grade each claim in a Codex report with the Admiralty Code. The letter grades the source from A to F. The digit grades how well other evidence confirms the claim, from 1 to 6. The reader sees what was observed, what was inferred and what nobody checked.",
+    "developerName": "Yongxiang Zhan",
+    "category": "Productivity",
+    "capabilities": [
+      "Instructions"
+    ],
+    "websiteURL": "https://github.com/zyx1121/admiralty-code",
+    "defaultPrompt": [
+      "Use admiralty-code for this report.",
+      "Grade each finding by source and confirmation.",
+      "How sure are you? Grade the claims."
+    ],
+    "brandColor": "#1E3A8A"
+  }
+}

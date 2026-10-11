@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "admiralty-code",
+  "description": "Grade each claim an agent reports with the Admiralty Code: source A to F, credibility 1 to 6.",
+  "owner": {
+    "name": "Yongxiang Zhan"
+  },
+  "plugins": [
+    {
+      "name": "admiralty-code",
+      "description": "Admiralty Code grades for agent reports.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
